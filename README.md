@@ -43,6 +43,7 @@ I enjoy building scalable web applications and AI-powered solutions that solve r
 
 <p>
 <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nextjs,streamlit" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 </p>
 
 ### Backend
