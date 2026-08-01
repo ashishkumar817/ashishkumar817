@@ -42,7 +42,7 @@ I enjoy building scalable web applications and AI-powered solutions that solve r
 ### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind" />
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,nextjs,streamlit" />
 </p>
 
 ### Backend
