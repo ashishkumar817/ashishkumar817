@@ -48,7 +48,7 @@ I enjoy building scalable web applications and AI-powered solutions that solve r
 ### Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=flask,spring" />
+<img src="https://skillicons.dev/icons?i=flask,spring,fastapi" />
 </p>
 
 ### Database
