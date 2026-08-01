@@ -43,7 +43,6 @@ I enjoy building scalable web applications and AI-powered solutions that solve r
 
 <p>
 <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nextjs,streamlit" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 </p>
 
 ### Backend
@@ -71,6 +70,15 @@ I enjoy building scalable web applications and AI-powered solutions that solve r
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 </p>
+
+## 🤖 AI Development Tools
+
+  ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
+  ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
+  ![Claude](https://img.shields.io/badge/Claude-D97706?style=for-the-badge)
+  ![Lovable](https://img.shields.io/badge/Lovable-FF4F8B?style=for-the-badge)
+  ![Antigravity](https://img.shields.io/badge/Antigravity-6A5ACD?style=for-the-badge)
+  ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-181717?style=for-the-badge&logo=github)
 
 ---
 
