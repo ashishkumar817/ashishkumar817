@@ -142,7 +142,7 @@ Independently developed and contributed to multiple business websites.
 |---|---|
 | Western Eagle Transport | [Visit Website](https://westerneagletransportllc.com) |
 | SnapIt Events | [Visit Website](https://snapitevents.in) |
-| Ilika Institute | Business Website |
+| Ilika Institute | [Visit Website](https://ilika-institute-website.vercel.app) |
 | Future Fitness Gym | [Visit Website](https://futurefitness.in/) |
 
 ---
