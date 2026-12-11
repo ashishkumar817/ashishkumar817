@@ -143,7 +143,7 @@ Independently developed and contributed to multiple business websites.
 | Western Eagle Transport | [Visit Website](https://westerneagletransportllc.com) |
 | SnapIt Events | [Visit Website](https://snapitevents.in) |
 | Ilika Institute | Business Website |
-| Future Fitness Gym | Business Website |
+| Future Fitness Gym | [Visit Website](https://futurefitness.in/) |
 
 ---
 
@@ -170,8 +170,8 @@ Independently developed and contributed to multiple business websites.
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ashishkumar817&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashishkumar817&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ashishkumar817&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashishkumar817&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 </p>
 
 ---
@@ -187,7 +187,7 @@ Independently developed and contributed to multiple business websites.
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ashishkumar817&theme=tokyo-night&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ashishkumar817&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%" />
 </p>
 
 ---
@@ -195,7 +195,7 @@ Independently developed and contributed to multiple business websites.
 ## 🌐 Connect With Me
 
 <p>
-  <a href="https://www.linkedin.com/in/ashishkumar21/">
+  <a href="https://www.linkedin.com/in/ashishkumar21-">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:ashishkumarkaup@gmail.com">
